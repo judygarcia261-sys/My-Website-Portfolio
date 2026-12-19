@@ -579,6 +579,44 @@
     }
     @media(prefers-reduced-motion:reduce){.testimonial-card{transition:none!important}.testimonial-card:hover{transform:none}}
 
+  
+    /* JGA credentials showcase — editorial certificate display */
+    .credentials-section{background:#f7f4ee}
+    .credentials-heading{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(220px,.6fr);align-items:end;gap:48px;margin-bottom:39px}
+    .credentials-heading h2{max-width:16ch;margin:13px 0 0;font:500 clamp(2.45rem,4.7vw,3.8rem)/1.1 var(--serif);letter-spacing:-.05em;color:#292620}
+    .credentials-heading>p{max-width:36ch;margin:0 0 4px;color:#766f65;font-size:.88rem;line-height:1.85}
+    .credential-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:stretch}
+    .credential-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fffefa;border:1px solid #e3dbcf;box-shadow:0 8px 25px rgba(40,37,32,.035);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+    .credential-card:hover{transform:translateY(-3px);border-color:#c8b48f;box-shadow:0 16px 34px rgba(40,37,32,.065)}
+    .credential-preview{position:relative;display:grid;place-items:center;width:100%;aspect-ratio:1.58/1;padding:20px;background:#ede8df;border:0;border-bottom:1px solid #e5ddd1;cursor:zoom-in;overflow:hidden}
+    .credential-preview img{width:100%;height:100%;object-fit:contain;object-position:center;background:#fff;box-shadow:0 5px 18px rgba(40,37,32,.075);transition:transform .3s ease}
+    .credential-preview:hover img{transform:scale(1.018)}
+    .credential-preview-label{position:absolute;z-index:1;top:13px;right:13px;display:flex;align-items:center;gap:8px;padding:7px 10px;background:rgba(255,254,250,.94);border:1px solid rgba(217,203,181,.85);color:#806a48;font-size:.56rem;font-weight:700;letter-spacing:.13em;pointer-events:none}
+    .credential-copy{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:22px 24px 23px}
+    .credential-meta{display:flex;justify-content:space-between;gap:10px;width:100%;padding-bottom:12px;border-bottom:1px solid #ebe4d9;color:#927b57;font-size:.56rem;font-weight:700;letter-spacing:.14em}
+    .credential-meta span:last-child{text-align:right;color:#928879}
+    .credential-copy h3{margin:17px 0 7px;color:#302c25;font:500 1.38rem/1.25 var(--serif);letter-spacing:-.025em}
+    .credential-copy p{margin:0;color:#766f65;font-size:.82rem;line-height:1.8}
+    .credential-open{display:inline-flex;align-items:center;gap:10px;margin-top:auto;padding:20px 0 0;border:0;background:transparent;color:#806a48;font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+    .credential-open span{display:grid;place-items:center;width:27px;height:27px;border:1px solid #d9cbb5;border-radius:50%;font-size:.85rem;transition:background .2s ease,color .2s ease}
+    .credential-open:hover span{background:#292620;color:#fffefa}
+    .credential-preview:focus-visible,.credential-open:focus-visible{outline:2px solid #b89a6b;outline-offset:-4px}
+    @media(max-width:760px){
+      .credentials-heading{grid-template-columns:1fr;gap:14px;margin-bottom:29px}
+      .credentials-heading h2{font-size:clamp(2.3rem,8vw,3.2rem)}
+      .credentials-heading>p{max-width:55ch}
+    }
+    @media(max-width:580px){
+      .credential-grid{grid-template-columns:1fr;gap:14px}
+      .credential-preview{aspect-ratio:1.48/1;padding:14px}
+      .credential-copy{padding:19px 20px 21px}
+      .credential-copy h3{font-size:1.3rem}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .credential-card,.credential-preview img,.credential-open span{transition:none!important}
+      .credential-card:hover,.credential-preview:hover img{transform:none}
+    }
+
   </style>
 </head>
 <body>
@@ -770,11 +808,45 @@
     <article class="tool-group"><span class="work-label">Productivity</span><h3>Everyday workflow</h3><div class="tags"><span class="tag">Google Workspace</span><span class="tag">Google Docs</span><span class="tag">Google Drive</span><span class="tag">Gmail</span></div></article>
     <article class="tool-group"><span class="work-label">AI assistance</span><h3>Research & ideation</h3><div class="tags"><span class="tag">ChatGPT</span></div></article>
   </div></div></section>
-  <section class="section" id="certifications"><div class="wrap"><div class="section-head"><div class="eyebrow">Certifications</div><h2>Learning that supports better work.</h2><p>Professional development in social media and digital marketing, alongside hands-on project experience.</p></div>
-    <div class="certs"><article class="cert"><img src="Social Media Cert- HubSpot.png" alt="HubSpot Academy social media certification"><h3>Social Media Certification</h3><p>HubSpot Academy</p></article><article class="cert"><img src="Semrush Academy Certificate.jpg" alt="Semrush Academy social media marketing certificate"><h3>Social Media Marketing Crash Course</h3><p>Semrush Academy</p></article></div>
-  </div></section>
+  <section class="section credentials-section" id="certifications">
+  <div class="wrap">
+    <div class="credentials-heading">
+      <div>
+        <div class="eyebrow">Professional development / 01—02</div>
+        <h2>Credentials that keep my work informed.</h2>
+      </div>
+      <p>Selected learning in social media strategy and digital marketing—building knowledge I can bring into everyday creative and online support.</p>
+    </div>
+    <div class="credential-grid">
+      <article class="credential-card">
+        <button class="credential-preview" type="button" data-credential-title="Social Media Certification" data-credential-issuer="HubSpot Academy" data-credential-description="HubSpot Academy certification covering social media strategy, monitoring, content strategy, engagement, social media policies, and social ROI." aria-label="View HubSpot Academy Social Media Certification">
+          <span class="credential-preview-label">VIEW CREDENTIAL <span aria-hidden="true">↗</span></span>
+          <img src="Social Media Cert- HubSpot.png" alt="HubSpot Academy Social Media Certification issued to Judy Garcia" loading="lazy" decoding="async">
+        </button>
+        <div class="credential-copy">
+          <div class="credential-meta"><span>01 / SOCIAL MEDIA</span><span>HUBSPOT ACADEMY</span></div>
+          <h3>Social Media Certification</h3>
+          <p>Social media strategy, monitoring, content strategy, engagement, and social ROI.</p>
+          <button class="credential-open" type="button" data-credential-title="Social Media Certification" data-credential-issuer="HubSpot Academy" data-credential-description="HubSpot Academy certification covering social media strategy, monitoring, content strategy, engagement, social media policies, and social ROI.">View certificate <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+      <article class="credential-card">
+        <button class="credential-preview" type="button" data-credential-title="Social Media Marketing Crash Course" data-credential-issuer="Semrush Academy" data-credential-description="Certificate of achievement for successful completion of the Social Media Marketing Crash Course.">
+          <span class="credential-preview-label">VIEW CREDENTIAL <span aria-hidden="true">↗</span></span>
+          <img src="Semrush Academy Certificate.jpg" alt="Semrush Academy Social Media Marketing Crash Course certificate issued to Judy Garcia Arpilleda" loading="lazy" decoding="async">
+        </button>
+        <div class="credential-copy">
+          <div class="credential-meta"><span>02 / DIGITAL MARKETING</span><span>SEMRUSH ACADEMY</span></div>
+          <h3>Social Media Marketing Crash Course</h3>
+          <p>Course completion focused on social media marketing fundamentals and practical digital marketing knowledge.</p>
+          <button class="credential-open" type="button" data-credential-title="Social Media Marketing Crash Course" data-credential-issuer="Semrush Academy" data-credential-description="Certificate of achievement for successful completion of the Social Media Marketing Crash Course.">View certificate <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-  <section class="section testimonials" id="testimonials">
+<section class="section testimonials" id="testimonials">
   <div class="wrap">
     <div class="testimonials-header">
       <div>
@@ -862,6 +934,17 @@
     img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Open larger preview: '+img.alt);
     const openPreview=()=>{galleryPreview.src=img.src;galleryPreview.alt=img.alt;document.getElementById('galleryTitle').textContent=img.closest('.project-card').querySelector('h3').textContent;document.getElementById('galleryCaption').textContent=img.alt;galleryDialog.showModal();};
     img.addEventListener('click',openPreview);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPreview();}});
+  });
+  document.querySelectorAll('.credential-preview,.credential-open').forEach(button=>{
+    button.addEventListener('click',()=>{
+      const card=button.closest('.credential-card');
+      const img=card.querySelector('.credential-preview img');
+      galleryPreview.src=img.src;
+      galleryPreview.alt=img.alt;
+      document.getElementById('galleryTitle').textContent=button.dataset.credentialTitle;
+      document.getElementById('galleryCaption').textContent=button.dataset.credentialIssuer+' · '+button.dataset.credentialDescription;
+      galleryDialog.showModal();
+    });
   });
   const projectInfo={
     'StyleXpress':{category:'Fashion and social media content',overview:'Ongoing creative support for a fashion-focused brand, helping maintain a consistent and engaging social media presence.',objective:'Keep the brand active and visually consistent across its social media platforms while supporting promotions and content updates.',responsibilities:'Created consistent social media content, designed promotional graphics, and published posts across the brand’s social media platforms.',tools:'Canva',deliverables:'Social media content, promotional graphics, and cross-platform post publishing.'},
