@@ -307,6 +307,70 @@
       *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
     }
 
+  
+    /* JGA homepage introduction — refined editorial presentation */
+    .hero{position:relative;isolation:isolate;padding:clamp(76px,8.2vw,112px) 0 clamp(88px,9vw,122px);background:#f7f4ee;overflow:hidden}
+    .hero:before{content:"";position:absolute;z-index:-1;top:0;left:0;width:36%;height:1px;background:linear-gradient(90deg,rgba(184,154,107,.65),transparent)}
+    .hero-grid{grid-template-columns:minmax(0,1.04fr) minmax(350px,.96fr);gap:clamp(48px,7vw,92px);align-items:center}
+    .hero-copy{max-width:610px;padding:12px 0}
+    .hero-kicker{display:flex;align-items:center;gap:12px;color:#8f7651;font-size:.66rem;font-weight:700;letter-spacing:.19em;line-height:1.5}
+    .hero-kicker>span{display:inline-block;width:30px;height:1px;background:#b89a6b;flex:0 0 30px}
+    .hero h1{font-size:clamp(3.6rem,6.1vw,5.65rem);line-height:.99;letter-spacing:-.067em;margin:24px 0 25px;max-width:10.5ch}
+    .hero h1 em{color:#a8895b;font-weight:400}
+    .hero-lead{max-width:49ch;margin:0;color:#6c675f;font-size:1.02rem;line-height:1.95}
+    .hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin:32px 0 24px}
+    .hero-actions .button{min-height:49px;padding:13px 20px}
+    .hero-actions .button.secondary{border-color:#d3c8b8;background:transparent}
+    .hero-actions .button.secondary:hover{background:#eee7dc;border-color:#b89a6b}
+    .hero-footnote{display:flex;align-items:center;gap:10px;padding-top:17px;border-top:1px solid #e3dbcf;max-width:390px}
+    .hero-footnote p{margin:0;color:#777168;font-size:.73rem;letter-spacing:.025em}
+    .hero-status-dot{width:7px;height:7px;border-radius:50%;background:#ad9166;box-shadow:0 0 0 4px rgba(173,145,102,.13);flex:0 0 7px}
+    .portrait-wrap{max-width:470px;width:100%;margin-left:auto;padding-top:20px}
+    .portrait-overline{margin:0 0 12px 2px;color:#948269;font-size:.59rem;font-weight:700;letter-spacing:.2em;text-align:left}
+    .portrait-wrap:before{inset:42px -20px -20px 20px;border:1px solid rgba(184,154,107,.76)}
+    .portrait{height:clamp(440px,47vw,590px);min-height:0;object-fit:cover;object-position:center 12%;background:#e9e2d7;box-shadow:0 22px 52px rgba(40,37,32,.09)}
+    .portrait-note{left:-32px;bottom:25px;display:flex;flex-direction:column;gap:4px;min-width:220px;padding:14px 20px 15px;background:#fffefa;border-left:2px solid #b89a6b;box-shadow:0 12px 32px rgba(40,37,32,.1)}
+    .portrait-note span{font-size:.58rem;font-style:normal;font-weight:700;letter-spacing:.18em;color:#9a8058}
+    .portrait-note strong{font:italic 1rem/1.4 var(--serif);font-weight:400;color:#38342d}
+    .trust-strip{padding:18px 0}
+    .trust-inner{gap:13px 22px}
+    .trust-inner span{font-size:.62rem;letter-spacing:.16em}
+    .trust-inner strong{font-size:.94rem}
+    @media(max-width:1020px){
+      .navlinks{gap:clamp(14px,2vw,22px)}
+      .hero-grid{grid-template-columns:minmax(0,1fr) minmax(320px,.88fr);gap:5%}
+      .hero h1{font-size:clamp(3.2rem,6.2vw,4.8rem)}
+    }
+    @media(max-width:760px){
+      .hero{padding:62px 0 82px}
+      .hero-grid{grid-template-columns:1fr;gap:48px}
+      .hero-copy{max-width:650px;padding:0}
+      .hero h1{font-size:clamp(3.3rem,10.8vw,4.8rem);max-width:11ch}
+      .hero-lead{max-width:58ch;font-size:.98rem}
+      .portrait-wrap{width:min(86%,440px);margin:0 auto 0 18px;padding-top:0}
+      .portrait-overline{margin-bottom:11px}
+      .portrait-wrap:before{inset:29px -15px -15px 15px}
+      .portrait{height:460px;max-height:112vw}
+      .portrait-note{left:-17px;bottom:18px}
+    }
+    @media(max-width:560px){
+      .hero{padding:48px 0 68px}
+      .hero-kicker{font-size:.58rem;letter-spacing:.15em;gap:9px}
+      .hero-kicker>span{width:22px;flex-basis:22px}
+      .hero h1{font-size:clamp(3rem,12.5vw,4.1rem);margin:20px 0 20px}
+      .hero-lead{font-size:.92rem;line-height:1.85}
+      .hero-actions{flex-direction:column;align-items:stretch;gap:10px;margin:26px 0 21px}
+      .hero-actions .button{width:100%}
+      .hero-footnote{padding-top:14px}
+      .hero-footnote p{font-size:.69rem}
+      .portrait-wrap{width:88%;margin-left:13px}
+      .portrait{height:390px;max-height:110vw}
+      .portrait-note{left:-12px;bottom:15px;min-width:205px;padding:12px 15px}
+      .portrait-note strong{font-size:.93rem}
+      .trust-inner{gap:10px 14px}
+      .trust-inner span{width:100%;text-align:center}
+    }
+
   </style>
 </head>
 <body>
@@ -315,7 +379,7 @@
     <a class="brand" href="#home"><img src="jga-monogram.webp" alt="JGA monogram"><span>JGA <span style="color:var(--gold)">/</span> JUDY GARCIA</span></a>
     <button class="menu" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
     <div class="navlinks" id="navLinks">
-      <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#testimonials">Client feedback</a><a href="#why-work">Why work with me</a><a href="#about">About</a><a href="#tools">Tools</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#about">About</a><a href="#testimonials">Client feedback</a><a href="#contact">Contact</a>
     </div>
     <a class="nav-cta" href="#contact">Let's work together ↗</a>
   </nav>
@@ -324,15 +388,16 @@
   <section class="hero" id="home">
     <div class="wrap hero-grid">
       <div class="hero-copy">
-        <div class="eyebrow">Virtual Assistance · Creative Support</div>
+        <div class="hero-kicker"><span aria-hidden="true"></span> JGA / CREATIVE & ADMINISTRATIVE SUPPORT</div>
         <h1>Thoughtful support.<br><em>Beautifully</em> delivered.</h1>
-        <p class="hero-lead">I’m Judy Garcia, a virtual assistant and creative support partner helping busy business owners stay organized, show up consistently online, and bring their ideas to life.</p>
-        <div class="hero-actions"><a class="button" href="#contact">Discuss your project ↗</a><a class="button secondary" href="#work">Explore my work</a></div>
-        <p class="micro">Based in the Philippines · Available for remote collaboration</p>
+        <p class="hero-lead">I bring practical administrative support and a creative eye to the everyday work of running a business—helping you stay organized, show up consistently, and move ideas forward.</p>
+        <div class="hero-actions"><a class="button" href="#contact">Let's work together ↗</a><a class="button secondary" href="#work">View selected work <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-footnote"><span class="hero-status-dot" aria-hidden="true"></span><p>Based in the Philippines <span aria-hidden="true">·</span> Supporting businesses remotely</p></div>
       </div>
       <div class="portrait-wrap">
+        <div class="portrait-overline">A THOUGHTFUL PARTNER FOR YOUR DAY-TO-DAY</div>
         <img class="portrait" src="judy-professional-photo.webp.webp" alt="Judy Garcia, virtual assistant and creative support professional" loading="eager" fetchpriority="high" decoding="async">
-        <div class="portrait-note">Organized mind. Creative eye. Reliable support.</div>
+        <div class="portrait-note"><span>JUDY GARCIA</span><strong>Organized mind. Creative eye. Reliable support.</strong></div>
       </div>
     </div>
   </section>
