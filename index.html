@@ -497,6 +497,55 @@
     }
     @media(prefers-reduced-motion:reduce){.service-card,.service-card .learn-more span{transition:none!important}.service-card:hover{transform:none}}
 
+  
+    /* JGA About section — editorial introduction, working principles and portrait */
+    .about-section{background:#f7f4ee}
+    .about-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:34px;padding-bottom:18px;border-bottom:1px solid #e3dbcf}
+    .about-intro p{max-width:36ch;margin:0;color:#82796d;font:italic 1.02rem/1.5 var(--serif);text-align:right}
+    .about-grid{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(44px,7vw,88px);align-items:center}
+    .about-copy{max-width:590px}
+    .about-copy h2{max-width:12ch;margin:10px 0 23px;font-size:clamp(2.8rem,4.7vw,4rem);line-height:1.05;letter-spacing:-.05em}
+    .about-copy h2 em{color:#a8895b;font-weight:400}
+    .about-copy p{max-width:58ch;color:#746f66;font-size:.94rem;line-height:1.9}
+    .about-copy .about-lead{color:#4e4941;font-size:1.03rem;line-height:1.85}
+    .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 18px;margin-top:31px}
+    .fact{border-top:1px solid #ded5c8;padding-top:12px}
+    .fact strong{font-size:1.02rem;letter-spacing:-.015em}
+    .fact span{display:block;margin-top:2px;font-size:.75rem;line-height:1.55;color:#827a70}
+    .about-work-link{display:inline-flex;align-items:center;gap:11px;margin-top:29px;padding-bottom:7px;border-bottom:1px solid #b89a6b;color:#806a48;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;transition:gap .2s ease,color .2s ease}
+    .about-work-link:hover{gap:16px;color:#302b23}
+    .about-panel{width:100%;max-width:530px;margin-left:auto;padding:29px 30px 24px;background:#fffefa;border:1px solid #e5ddd1;box-shadow:0 16px 38px rgba(40,37,32,.045)}
+    .about-panel-kicker{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:23px;padding-bottom:13px;border-bottom:1px solid #ebe4d9;color:#927b57;font-size:.57rem;font-weight:700;letter-spacing:.17em}
+    .about-panel-kicker span:last-child{color:#aaa092}
+    .about-panel>h3{margin:0 0 15px;font:500 1.55rem/1.2 var(--serif);letter-spacing:-.025em}
+    .about-panel .tags{gap:8px}
+    .about-panel .tag{padding:7px 10px;border-color:#e8e0d5;background:#fbf9f4;color:#71695e;font-size:.7rem}
+    .about-approach{margin-top:24px;padding-top:21px;border-top:1px solid #e8e0d5}
+    .about-approach-heading{display:flex;align-items:center;gap:13px}
+    .about-approach-number{display:grid;place-items:center;width:36px;height:36px;flex:0 0 36px;border:1px solid #d9cbb5;border-radius:50%;color:#9c8053;font:italic 1rem var(--serif)}
+    .about-approach-label{display:block;margin-bottom:3px;color:#9b8058;font-size:.56rem;font-weight:700;letter-spacing:.17em}
+    .about-approach-heading h3{margin:0;font:500 1.42rem/1.2 var(--serif);letter-spacing:-.025em}
+    .about-approach>p{margin:13px 0 0;color:#746f66;font-size:.84rem;line-height:1.8}
+    .approach-photo{display:block;width:100%;max-width:360px;max-height:290px;height:auto;object-fit:contain;object-position:center bottom;margin:15px auto 0}
+    @media(max-width:900px){
+      .about-grid{gap:38px;grid-template-columns:1fr 1fr}
+      .about-copy h2{font-size:clamp(2.5rem,4.6vw,3.5rem)}
+      .about-panel{padding:25px 23px 20px}
+      .approach-photo{max-width:320px;max-height:260px}
+    }
+    @media(max-width:700px){
+      .about-intro{align-items:flex-start;flex-direction:column;gap:7px;margin-bottom:27px}
+      .about-intro p{text-align:left;font-size:.98rem}
+      .about-grid{grid-template-columns:1fr;gap:31px}
+      .about-copy{max-width:none}
+      .about-copy h2{font-size:clamp(2.65rem,10vw,3.55rem)}
+      .about-copy p{font-size:.91rem}
+      .about-panel{max-width:none;margin:0;padding:24px 21px 19px}
+      .approach-photo{max-width:340px;max-height:270px}
+      .about-work-link{margin-top:23px}
+    }
+    @media(prefers-reduced-motion:reduce){.about-work-link{transition:none!important}}
+
   </style>
 </head>
 <body>
@@ -640,11 +689,49 @@
     <article class="step"><b>02</b><h3>Organize</h3><p>I clarify the scope, agree on deliverables and timelines, and set up a simple workflow for the work.</p></article>
     <article class="step"><b>03</b><h3>Deliver & refine</h3><p>I work through the agreed tasks, share updates, and use your feedback to improve the process.</p></article>
   </div></div></section>
-  <section class="section" id="about"><div class="wrap about-grid"><div class="about-copy"><div class="eyebrow">Meet your support partner</div><h2>Hi, I’m Judy.<br>It’s lovely to meet you.</h2><p>I’m a creative and administrative virtual assistant who enjoys helping business owners bring structure to everyday tasks and care to their online presence.</p><p>My approach combines practical organization with creative support. I enjoy understanding a client’s preferences, researching when needed, and making thoughtful adjustments so the work fits the brief and the brand.</p><p>I’m proactive, adaptable, detail-oriented, and open to feedback. I value clear communication and dependable follow-through in every collaboration.</p><div class="facts"><div class="fact"><strong>Creative support</strong><span>Canva & CapCut</span></div><div class="fact"><strong>Social coordination</strong><span>Planning & scheduling support</span></div><div class="fact"><strong>Admin assistance</strong><span>Organized task support</span></div><div class="fact"><strong>Client-focused</strong><span>Clear communication</span></div></div></div>
-    <aside class="toolbox"><h3>My working principles</h3><div class="tags"><span class="tag">Reliability</span><span class="tag">Adaptability</span><span class="tag">Attention to detail</span><span class="tag">Proactive research</span><span class="tag">Clear communication</span><span class="tag">Open to feedback</span></div><hr><h3>How I approach each task</h3><p style="color:var(--muted);font-size:.9rem;margin:0">Understand the brief, clarify expectations, stay organized, communicate progress, and review the details before delivery.</p>
-    <img class="approach-photo" src="judy-how-i-approach.webp" alt="Judy Garcia wearing a beige blazer and holding a laptop" loading="lazy" decoding="async"></aside>
-  </div></section>
-  <section class="section tools-section" id="tools"><div class="wrap"><div class="section-head"><div class="eyebrow">My tools & technology</div><h2>Tools that help me create and stay organized.</h2><p>I use a practical mix of creative, social media, productivity, and AI-assisted tools, choosing what best fits the task and your workflow.</p></div><div class="tool-groups">
+  <section class="section about-section" id="about">
+  <div class="wrap">
+    <div class="about-intro">
+      <div class="eyebrow">A little about me</div>
+      <p>Creative thinking, considered details, and dependable support.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <h2>Hi, I’m Judy.<br><em>It’s lovely to meet you.</em></h2>
+        <p class="about-lead">I’m a creative and administrative virtual assistant who brings thoughtful organization and visual support to the everyday work of running a business.</p>
+        <p>I enjoy understanding the goal before I begin, keeping communication clear, and paying attention to the details that make work feel complete. I’m proactive, adaptable, and always open to feedback.</p>
+        <div class="facts" aria-label="Ways I can support your business">
+          <div class="fact"><strong>Creative support</strong><span>Canva & CapCut</span></div>
+          <div class="fact"><strong>Social coordination</strong><span>Content & publishing support</span></div>
+          <div class="fact"><strong>Administrative help</strong><span>Organized task support</span></div>
+          <div class="fact"><strong>Client-focused</strong><span>Clear communication</span></div>
+        </div>
+        <a class="about-work-link" href="#work">Explore selected work <span aria-hidden="true">↗</span></a>
+      </div>
+      <aside class="toolbox about-panel">
+        <div class="about-panel-kicker"><span>THE WAY I WORK</span><span>JGA / 01—02</span></div>
+        <h3>My working principles</h3>
+        <div class="tags">
+          <span class="tag">Reliability</span>
+          <span class="tag">Adaptability</span>
+          <span class="tag">Attention to detail</span>
+          <span class="tag">Proactive research</span>
+          <span class="tag">Clear communication</span>
+          <span class="tag">Open to feedback</span>
+        </div>
+        <div class="about-approach">
+          <div class="about-approach-heading">
+            <span class="about-approach-number">02</span>
+            <div><span class="about-approach-label">MY APPROACH</span><h3>How I approach each task</h3></div>
+          </div>
+          <p>Understand the brief, clarify expectations, stay organized, communicate progress, and review the details before delivery.</p>
+          <img class="approach-photo" src="judy-how-i-approach.webp" alt="Judy Garcia wearing a beige blazer and holding a laptop" loading="lazy" decoding="async">
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="section tools-section" id="tools"><div class="wrap"><div class="section-head"><div class="eyebrow">My tools & technology</div><h2>Tools that help me create and stay organized.</h2><p>I use a practical mix of creative, social media, productivity, and AI-assisted tools, choosing what best fits the task and your workflow.</p></div><div class="tool-groups">
     <article class="tool-group"><span class="work-label">Design & creative</span><h3>Visual content</h3><div class="tags"><span class="tag">Canva</span><span class="tag">CapCut</span></div></article>
     <article class="tool-group"><span class="work-label">Social media</span><h3>Publishing & coordination</h3><div class="tags"><span class="tag">Meta Business Suite</span></div></article>
     <article class="tool-group"><span class="work-label">Productivity</span><h3>Everyday workflow</h3><div class="tags"><span class="tag">Google Workspace</span><span class="tag">Google Docs</span><span class="tag">Google Drive</span><span class="tag">Gmail</span></div></article>
