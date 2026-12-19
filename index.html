@@ -371,6 +371,78 @@
       .trust-inner span{width:100%;text-align:center}
     }
 
+  
+    /* JGA portfolio centerpiece — editorial project showcase */
+    .work-section{background:#f3efe7;position:relative}
+    .work-section-head{max-width:760px;margin-bottom:40px}
+    .work-section-head h2{max-width:15ch;font-size:clamp(2.65rem,5.1vw,4.1rem);letter-spacing:-.055em}
+    .work-section-head p{max-width:62ch}
+    .portfolio-showcase{display:grid;gap:22px}
+    .project-card{min-width:0;overflow:hidden;background:#fffefa;border:1px solid #e2d9cb;box-shadow:0 8px 26px rgba(40,37,32,.035);transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+    .project-card:hover{transform:translateY(-4px);border-color:#cbb895;box-shadow:0 18px 42px rgba(40,37,32,.085)}
+    .project-card--feature{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.8fr);align-items:stretch}
+    .project-visual{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;min-height:320px;background:#eae4d9;isolation:isolate}
+    .project-visual img{display:block;width:100%;height:100%;min-height:320px;max-height:430px;object-fit:contain;padding:18px;cursor:zoom-in;transition:transform .45s ease}
+    .project-visual:hover img{transform:scale(1.018)}
+    .project-visual--stylexpress{min-height:390px;background:#282620}
+    .project-visual--stylexpress img{min-height:390px;max-height:460px;padding:0}
+    .project-visual--beauty{background:#f4f0e9}
+    .project-visual--beauty img{max-height:390px;padding:15px 24px}
+    .project-visual--etsy{background:#e8e0d2}
+    .project-visual--etsy img{max-height:390px;padding:20px}
+    .project-visual-label{position:absolute;z-index:2;top:17px;left:18px;padding:7px 10px;background:rgba(255,254,250,.94);color:#817052;font-size:.57rem;font-weight:700;letter-spacing:.15em;line-height:1.3}
+    .project-visual--stylexpress .project-visual-label{background:rgba(255,254,250,.95)}
+    .project-visual-hint{position:absolute;z-index:2;right:15px;bottom:15px;padding:7px 10px;background:rgba(40,37,32,.82);color:#fffefa;font-size:.61rem;letter-spacing:.08em;pointer-events:none;opacity:.88;transition:opacity .2s ease}
+    .project-visual:hover .project-visual-hint{opacity:1}
+    .project-card-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(25px,3.1vw,42px)}
+    .project-card-meta{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid #e8e0d5;color:#947a52;font-size:.61rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+    .project-card-meta span:last-child{color:#a9a092}
+    .project-card-copy h3{margin:20px 0 10px;font:500 clamp(1.65rem,2.5vw,2.25rem)/1.12 var(--serif);letter-spacing:-.035em;color:#292620}
+    .project-card-copy p{margin:0;color:#746f66;font-size:.9rem;line-height:1.85}
+    .project-tools{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+    .project-tools span{padding:6px 9px;border:1px solid #e8e0d5;background:#fbf9f4;color:#746b5e;font-size:.64rem;letter-spacing:.02em}
+    .project-link{display:inline-flex;align-items:center;gap:11px;margin-top:25px;padding:0 0 7px;border:0;border-bottom:1px solid #b89a6b;background:transparent;color:#7f6844;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:gap .2s ease,color .2s ease}
+    .project-link:hover{gap:17px;color:#342e24}
+    .project-card-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .project-card-row .project-card{display:flex;flex-direction:column}
+    .project-card-row .project-visual{min-height:340px;height:340px}
+    .project-card-row .project-visual img{height:100%;min-height:0}
+    .project-card-row .project-card-copy{flex:1;padding:26px 28px 29px}
+    .project-card-row .project-card-copy h3{font-size:1.65rem;margin-top:17px}
+    .project-card-row .project-card-copy p{font-size:.87rem}
+    .project-card-row .project-link{margin-top:auto;padding-top:24px}
+    .detail-body .detail-meta{gap:17px 22px}
+    .detail-body .detail-meta div{padding-top:14px}
+    .detail-body .detail-meta b{letter-spacing:.14em}
+    @media(max-width:900px){
+      .project-card--feature{grid-template-columns:minmax(0,1.1fr) minmax(270px,.9fr)}
+      .project-visual--stylexpress,.project-visual--stylexpress img{min-height:340px}
+      .project-card-copy{padding:27px}
+      .project-card-row .project-visual{height:310px;min-height:310px}
+    }
+    @media(max-width:680px){
+      .work-section-head{margin-bottom:28px}
+      .work-section-head h2{font-size:clamp(2.35rem,9vw,3.15rem)}
+      .portfolio-showcase{gap:15px}
+      .project-card--feature{grid-template-columns:1fr}
+      .project-visual--stylexpress,.project-visual--stylexpress img{min-height:0;height:auto;aspect-ratio:16/9}
+      .project-visual--stylexpress img{padding:0}
+      .project-card-copy{padding:23px 22px 25px}
+      .project-card-copy h3{margin-top:15px}
+      .project-tools{margin-top:15px}
+      .project-link{margin-top:20px}
+      .project-card-row{grid-template-columns:1fr;gap:15px}
+      .project-card-row .project-visual{height:320px;min-height:320px}
+      .project-card-row .project-card-copy{padding:23px 22px 25px}
+      .project-card-row .project-link{margin-top:21px;padding-top:0}
+      .project-visual-label{top:12px;left:12px;font-size:.53rem}
+      .project-visual-hint{right:11px;bottom:11px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      .project-card,.project-visual img,.project-link{transition:none!important}
+      .project-card:hover,.project-visual:hover img{transform:none}
+    }
+
   </style>
 </head>
 <body>
@@ -420,41 +492,60 @@
       <article class="service"><span class="service-num">05 / WEB</span><h3>Basic Website Design</h3><p>Simple, clean website and landing-page support, including layout updates, content placement, and brand-aligned visual presentation.</p><small>Clear · Responsive-minded · Brand-led</small><button class="learn-more" type="button" data-service="Basic Website Design">Learn more ↗</button></article>
     </div>
   </div></section>
-  <section class="section" id="work"><div class="wrap"><div class="section-head"><div class="eyebrow">Selected work</div><h2>A glimpse of my creative approach.</h2><p>A selection of design and content samples. Some are client or business projects; others are practice and portfolio pieces.</p></div>
-    <div class="portfolio-albums">
-      <section class="portfolio-album" aria-labelledby="stylexpress-title">
-        <div class="album-heading"><div><span class="work-label">01 / Fashion & promotional design</span><h3 id="stylexpress-title">StyleXpress</h3><p>Fashion visuals, promotional posts, and brand-focused creative.</p></div><button class="case-study-link" type="button" data-project="StyleXpress">Project details ↗</button><span class="album-count">01 sample</span></div>
-        <div class="album-carousel" data-carousel>
-          <button class="carousel-arrow prev" type="button" aria-label="Previous StyleXpress samples" data-direction="-1">‹</button>
-          <div class="album-track" tabindex="0" aria-label="StyleXpress work samples">
-            <article class="album-slide"><img src="Sample work 1 Xtyle Express.png" alt="StyleXpress fashion promotional graphic"><div class="slide-caption"><span>Promotional creative</span><strong>Fashion campaign visual</strong></div></article>
-          </div>
-          <button class="carousel-arrow next" type="button" aria-label="Next StyleXpress samples" data-direction="1">›</button>
+  <section class="section work-section" id="work"><div class="wrap">
+    <div class="section-head work-section-head">
+      <div class="eyebrow">Selected work / 01—03</div>
+      <h2>Creative work, shaped with intention.</h2>
+      <p>A closer look at the content, visuals, and digital designs I help bring to life. Select a project to explore the work behind it, or open an image for a closer look.</p>
+    </div>
+    <div class="portfolio-showcase">
+      <article class="project-card project-card--feature">
+        <div class="project-visual project-visual--stylexpress">
+          <span class="project-visual-label">01 / FASHION & SOCIAL MEDIA</span>
+          <img src="Sample work 1 Xtyle Express.png" alt="StyleXpress portfolio presentation featuring fashion promotional graphics and social media content" loading="lazy" decoding="async">
+          <span class="project-visual-hint">View image ↗</span>
         </div>
-      </section>
-      <section class="portfolio-album" aria-labelledby="beauty-title">
-        <div class="album-heading"><div><span class="work-label">02 / Small business & social content</span><h3 id="beauty-title">Beauty & Skin Studio</h3><p>Promotional materials and visual content for a beauty business.</p></div><button class="case-study-link" type="button" data-project="Beauty & Skin Studio">Project details ↗</button><span class="album-count">01 sample</span></div>
-        <div class="album-carousel" data-carousel>
-          <button class="carousel-arrow prev" type="button" aria-label="Previous Beauty and Skin Studio samples" data-direction="-1">‹</button>
-          <div class="album-track" tabindex="0" aria-label="Beauty and Skin Studio work samples">
-            <article class="album-slide"><img src="Sample Work 2.jpeg" alt="Beauty and Skin Studio promotional design"><div class="slide-caption"><span>Small business social content</span><strong>Beauty studio promotional creative</strong></div></article>
-          </div>
-          <button class="carousel-arrow next" type="button" aria-label="Next Beauty and Skin Studio samples" data-direction="1">›</button>
+        <div class="project-card-copy">
+          <div class="project-card-meta"><span>Social media content</span><span>01</span></div>
+          <h3>StyleXpress</h3>
+          <p>Consistent content creation, promotional graphics, and cross-platform publishing for a fashion-focused brand.</p>
+          <div class="project-tools"><span>Content creation</span><span>Canva</span><span>Publishing</span></div>
+          <button class="project-link" type="button" data-project="StyleXpress">Explore project <span aria-hidden="true">↗</span></button>
         </div>
-      </section>
-      <section class="portfolio-album" aria-labelledby="etsy-title">
-        <div class="album-heading"><div><span class="work-label">03 / Upwork client project</span><h3 id="etsy-title">Etsy Template Customization</h3><p>Customized templates and digital designs prepared to match client direction.</p></div><button class="case-study-link" type="button" data-project="Etsy Template Customization">Project details ↗</button><span class="album-count">01 sample</span></div>
-        <div class="album-carousel" data-carousel>
-          <button class="carousel-arrow prev" type="button" aria-label="Previous Etsy samples" data-direction="-1">‹</button>
-          <div class="album-track" tabindex="0" aria-label="Etsy template customization work samples">
-            <article class="album-slide"><img src="Sample Work 3.jpg" alt="Etsy template customization design sample"><div class="slide-caption"><span>Template customization</span><strong>Digital design sample</strong></div></article>
+      </article>
+      <div class="project-card-row">
+        <article class="project-card">
+          <div class="project-visual project-visual--beauty">
+            <span class="project-visual-label">02 / BEAUTY & WELLNESS</span>
+            <img src="Sample Work 2.jpeg" alt="Beauty and Skin Studio opening soon promotional graphic" loading="lazy" decoding="async">
+            <span class="project-visual-hint">View image ↗</span>
           </div>
-          <button class="carousel-arrow next" type="button" aria-label="Next Etsy samples" data-direction="1">›</button>
-        </div>
-      </section>
+          <div class="project-card-copy">
+            <div class="project-card-meta"><span>Social media management</span><span>02</span></div>
+            <h3>Beauty & Skin Studio</h3>
+            <p>Promotional content, quality graphics, client inquiry responses, publishing, and performance monitoring.</p>
+            <div class="project-tools"><span>Canva</span><span>Meta Business Suite</span></div>
+            <button class="project-link" type="button" data-project="Beauty & Skin Studio">Explore project <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual project-visual--etsy">
+            <span class="project-visual-label">03 / DIGITAL DESIGN</span>
+            <img src="Sample Work 3.jpg" alt="Customized gender reveal themed digital template sample for Etsy" loading="lazy" decoding="async">
+            <span class="project-visual-hint">View image ↗</span>
+          </div>
+          <div class="project-card-copy">
+            <div class="project-card-meta"><span>Template customization</span><span>03</span></div>
+            <h3>Etsy Template Customization</h3>
+            <p>A gender-reveal themed digital template customized to follow the client's creative direction.</p>
+            <div class="project-tools"><span>Canva</span><span>Digital design</span></div>
+            <button class="project-link" type="button" data-project="Etsy Template Customization">Explore project <span aria-hidden="true">↗</span></button>
+          </div>
+        </article>
+      </div>
     </div>
   </div></section>
-  <section class="section approach"><div class="wrap"><div class="section-head"><div class="eyebrow">How we work</div><h2>A clear, collaborative process.</h2><p>Good support starts with understanding what you need and how you prefer to work.</p></div><div class="approach-grid">
+<section class="section approach"><div class="wrap"><div class="section-head"><div class="eyebrow">How we work</div><h2>A clear, collaborative process.</h2><p>Good support starts with understanding what you need and how you prefer to work.</p></div><div class="approach-grid">
     <article class="step"><b>01</b><h3>Understand</h3><p>We discuss your goals, priorities, tools, preferred communication, and the tasks you want to delegate.</p></article>
     <article class="step"><b>02</b><h3>Organize</h3><p>I clarify the scope, agree on deliverables and timelines, and set up a simple workflow for the work.</p></article>
     <article class="step"><b>03</b><h3>Deliver & refine</h3><p>I work through the agreed tasks, share updates, and use your feedback to improve the process.</p></article>
@@ -504,7 +595,7 @@
   const backToTop=document.getElementById('backToTop');
   const updateTopButton=()=>backToTop.classList.toggle('visible',window.scrollY>520);
   window.addEventListener('scroll',updateTopButton,{passive:true});updateTopButton();
-  const revealTargets=document.querySelectorAll('.section-head,.service,.work-card,.portfolio-album,.step,.about-copy,.toolbox,.tool-group,.cert,.testimonial-card,.contact-form');
+  const revealTargets=document.querySelectorAll('.section-head,.service,.work-card,.project-card,.step,.about-copy,.toolbox,.tool-group,.cert,.testimonial-card,.contact-form');
   revealTargets.forEach(el=>el.classList.add('reveal'));
   if('IntersectionObserver' in window){
     const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');revealObserver.unobserve(entry.target);}}),{threshold:.12});
@@ -530,20 +621,20 @@
   // Accessible portfolio image previews
   const galleryDialog=document.getElementById('galleryDialog');
   const galleryPreview=document.getElementById('galleryPreview');
-  document.querySelectorAll('.album-slide img').forEach(img=>{
+  document.querySelectorAll('.project-visual img').forEach(img=>{
     img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Open larger preview: '+img.alt);
-    const openPreview=()=>{galleryPreview.src=img.src;galleryPreview.alt=img.alt;document.getElementById('galleryTitle').textContent=img.closest('.portfolio-album').querySelector('h3').textContent;document.getElementById('galleryCaption').textContent=img.alt;galleryDialog.showModal();};
+    const openPreview=()=>{galleryPreview.src=img.src;galleryPreview.alt=img.alt;document.getElementById('galleryTitle').textContent=img.closest('.project-card').querySelector('h3').textContent;document.getElementById('galleryCaption').textContent=img.alt;galleryDialog.showModal();};
     img.addEventListener('click',openPreview);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPreview();}});
   });
   const projectInfo={
-    'StyleXpress':{category:'Fashion and social media content',overview:'Ongoing creative support for a fashion-focused brand, helping maintain a consistent and engaging social media presence.',objective:'Keep the brand active and visually consistent across its social media platforms while supporting promotions and content updates.',responsibilities:'Created consistent social media content, designed promotional graphics, and published posts across the brand’s social media platforms.',tools:'Canva',deliverables:'Social media content, promotional graphics, and cross-platform post publishing.',note:'Add the original project brief and any approved campaign results or performance highlights when available.'},
-    'Beauty & Skin Studio':{category:'Small business and social media management',overview:'Social media and creative support for a beauty business, focused on maintaining a consistent online presence and supporting audience growth.',objective:'Campaign target: gain 100 followers in one week through consistent content publishing, quality promotional graphics, and active audience communication. The content approach also aimed to improve visibility, reach, and engagement.',responsibilities:'Created social media content and quality promotional graphics, published posts across the business’s social platforms using Meta Business Suite, monitored and analyzed performance reports, and responded to client inquiries.',tools:'Canva and Meta Business Suite',deliverables:'Social media content, promotional graphics, published posts, client inquiry responses, and social media performance analysis.',note:'The 100-follower figure is presented as the campaign target. Add the final follower change or other performance results only if you have verified records.'},
-    'Etsy Template Customization':{category:'Digital template customization',overview:'A customized digital template sample prepared from project direction.',objective:'Adapt a template to the requested theme and visual requirements.',responsibilities:'Template customization and design adjustments.',tools:'Canva',deliverables:'Customized digital template sample',note:'Add the original brief and final delivery details if you have permission to share them.'}
+    'StyleXpress':{category:'Fashion and social media content',overview:'Ongoing creative support for a fashion-focused brand, helping maintain a consistent and engaging social media presence.',objective:'Keep the brand active and visually consistent across its social media platforms while supporting promotions and content updates.',responsibilities:'Created consistent social media content, designed promotional graphics, and published posts across the brand’s social media platforms.',tools:'Canva',deliverables:'Social media content, promotional graphics, and cross-platform post publishing.'},
+    'Beauty & Skin Studio':{category:'Small business and social media management',overview:'Social media and creative support for a beauty business, focused on maintaining a consistent online presence and supporting audience growth.',objective:'Campaign target: gain 100 followers in one week through consistent content publishing, quality promotional graphics, and active audience communication. The content approach also aimed to improve visibility, reach, and engagement.',responsibilities:'Created social media content and quality promotional graphics, published posts across the business’s social platforms using Meta Business Suite, monitored and analyzed performance reports, and responded to client inquiries.',tools:'Canva and Meta Business Suite',deliverables:'Social media content, promotional graphics, published posts, client inquiry responses, and social media performance analysis.'},
+    'Etsy Template Customization':{category:'Digital design and template customization',overview:'A gender-reveal themed digital template customized to follow the client’s creative direction.',objective:'Customize a digital template to match the requested theme and visual direction.',responsibilities:'Adapted the template layout and visual elements to align with the client’s direction.',tools:'Canva',deliverables:'Customized digital template.'}
   };
   const detailDialog=document.getElementById('detailDialog');
   document.querySelectorAll('[data-project]').forEach(btn=>btn.addEventListener('click',()=>{
     const p=projectInfo[btn.dataset.project];if(!p)return;
-    document.getElementById('detailBody').innerHTML='<span class="eyebrow">'+p.category+'</span><h2>'+btn.dataset.project+'</h2><p>'+p.overview+'</p><div class="detail-meta"><div><b>Objective</b><span>'+p.objective+'</span></div><div><b>My responsibilities</b><span>'+p.responsibilities+'</span></div><div><b>Tools used</b><span>'+p.tools+'</span></div><div><b>Deliverables</b><span>'+p.deliverables+'</span></div></div><p><strong>To complete this case study:</strong> '+p.note+'</p>';
+    document.getElementById('detailBody').innerHTML='<span class="eyebrow">'+p.category+'</span><h2>'+btn.dataset.project+'</h2><p>'+p.overview+'</p><div class="detail-meta"><div><b>Project focus</b><span>'+p.objective+'</span></div><div><b>My contribution</b><span>'+p.responsibilities+'</span></div><div><b>Tools used</b><span>'+p.tools+'</span></div><div><b>Deliverables</b><span>'+p.deliverables+'</span></div></div>';
     detailDialog.showModal();
   }));
   const serviceDescriptions={
