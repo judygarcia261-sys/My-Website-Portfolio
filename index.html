@@ -443,6 +443,60 @@
       .project-card:hover,.project-visual:hover img{transform:none}
     }
 
+  
+    /* JGA services — warm editorial cards and clear service discovery */
+    .services{background:#f7f4ee}
+    .services-head{max-width:760px;margin-bottom:40px}
+    .services-head h2{max-width:17ch;font-size:clamp(2.6rem,5vw,4rem);letter-spacing:-.055em}
+    .services-head p{max-width:62ch}
+    .service-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:15px;background:transparent;border:0}
+    .service-card{grid-column:span 2;position:relative;display:flex;flex-direction:column;align-items:stretch;min-height:295px;padding:25px 25px 22px;background:#fffefa;border:1px solid #e3dbcf;box-shadow:0 7px 22px rgba(40,37,32,.025);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+    .service-card:nth-child(4),.service-card:nth-child(5){grid-column:span 3}
+    .service-card:hover{transform:translateY(-4px);border-color:#c4aa80;box-shadow:0 17px 34px rgba(40,37,32,.065)}
+    .service-card-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:14px;border-bottom:1px solid #ebe4d9}
+    .service-card .service-num{font:italic 1.55rem/1 var(--serif);letter-spacing:-.04em;color:#b99a6b}
+    .service-category{font-size:.57rem;letter-spacing:.17em;color:#8d7959;font-weight:700;text-align:right}
+    .service-card h3{max-width:18ch;margin:21px 0 10px;font:500 clamp(1.35rem,2vw,1.7rem)/1.2 var(--serif);letter-spacing:-.035em;color:#2b2822}
+    .service-card p{max-width:52ch;margin:0;color:#766f65;font-size:.86rem;line-height:1.8}
+    .service-includes{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}
+    .service-includes span{padding:5px 8px;border:1px solid #ebe4d9;background:#fbf9f4;color:#796f61;font-size:.61rem;letter-spacing:.025em}
+    .service-card .learn-more{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:auto;padding:20px 0 0;color:#806a48;border:0;background:transparent;font-size:.67rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;text-align:left}
+    .service-card .learn-more span{display:grid;place-items:center;width:29px;height:29px;border:1px solid #d9cbb5;border-radius:50%;font-size:.9rem;transition:background .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
+    .service-card .learn-more:hover span{background:#292620;border-color:#292620;color:#fffefa;transform:translate(2px,-2px)}
+    .service-card:focus-within{border-color:#b99a6b}
+    .services-footnote{display:flex;align-items:center;gap:10px;margin:23px 0 0;color:#7d7569;font-size:.79rem}
+    .services-footnote span{color:#a98b5e}
+    .service-dialog{width:min(700px,calc(100% - 28px))}
+    .service-dialog .detail-body{padding:30px 34px 22px}
+    .service-dialog .detail-body h2{max-width:15ch;font-size:clamp(2rem,4vw,2.8rem)}
+    .service-dialog .detail-body>p{font-size:.92rem;line-height:1.85}
+    .service-detail-list{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px;margin:24px 0 4px;padding:0;list-style:none}
+    .service-detail-list li{display:flex;align-items:flex-start;gap:10px;padding:13px 14px;border:1px solid #e8e0d5;background:#fbf9f4;color:#5f594f;font-size:.82rem;line-height:1.6}
+    .service-detail-list li span{color:#a98b5e;font-size:.8rem}
+    .service-detail-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+    .service-detail-tools strong{font-size:.62rem;letter-spacing:.13em;text-transform:uppercase;color:#8d7959}
+    .service-detail-tools span{padding:6px 10px;border:1px solid #e8e0d5;color:#71695e;font-size:.72rem}
+    .service-dialog-footer{padding:0 34px 30px}
+    @media(max-width:900px){
+      .service-card{min-height:285px;padding:23px 22px 20px}
+      .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .service-card,.service-card:nth-child(4),.service-card:nth-child(5){grid-column:span 1}
+      .service-card:nth-child(5){grid-column:1/-1;min-height:230px}
+    }
+    @media(max-width:580px){
+      .services-head{margin-bottom:28px}
+      .services-head h2{font-size:clamp(2.25rem,9vw,3rem)}
+      .service-grid{grid-template-columns:1fr;gap:11px}
+      .service-card,.service-card:nth-child(4),.service-card:nth-child(5){grid-column:1/-1;min-height:0;padding:22px 21px 19px}
+      .service-card h3{font-size:1.5rem;margin-top:17px}
+      .service-card .learn-more{padding-top:17px}
+      .services-footnote{align-items:flex-start;font-size:.75rem}
+      .service-dialog .detail-body{padding:24px 21px 18px}
+      .service-dialog-footer{padding:0 21px 23px}
+      .service-detail-list{grid-template-columns:1fr;gap:8px}
+    }
+    @media(prefers-reduced-motion:reduce){.service-card,.service-card .learn-more span{transition:none!important}.service-card:hover{transform:none}}
+
   </style>
 </head>
 <body>
@@ -483,16 +537,52 @@
     <article class="step"><b>05</b><h3>Clear communication</h3><p>I value respectful communication, useful updates, and making sure expectations are understood from the start.</p></article>
     <article class="step"><b>06</b><h3>Creative & organized</h3><p>I bring together practical admin support and a creative eye to help keep everyday business tasks moving.</p></article>
   </div></div></section>
-  <section class="section services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What I can help with</div><h2>Reliable support, tailored to your workflow.</h2><p>Flexible services for entrepreneurs, small businesses, and growing teams. We can start with a focused task or discuss ongoing support.</p></div>
-    <div class="service-grid">
-      <article class="service"><span class="service-num">01 / ADMIN</span><h3>Virtual & Administrative Assistance</h3><p>Inbox and calendar support, data entry, online research, document formatting, file organization, and day-to-day administrative tasks.</p><small>Organized · Accurate · Confidential</small><button class="learn-more" type="button" data-service="Virtual & Administrative Assistance">Learn more ↗</button></article>
-      <article class="service"><span class="service-num">02 / SOCIAL</span><h3>Social Media Support</h3><p>Content planning assistance, caption drafting, post scheduling, basic page coordination, and support with responding to routine inquiries.</p><small>Consistent · On-brand · Audience-aware</small><button class="learn-more" type="button" data-service="Social Media Support">Learn more ↗</button></article>
-      <article class="service"><span class="service-num">03 / DESIGN</span><h3>Canva Graphic Design</h3><p>Social media graphics, promotional materials, presentation layouts, and template customization designed around your existing brand direction.</p><small>Clean · Cohesive · Purposeful</small><button class="learn-more" type="button" data-service="Canva Graphic Design">Learn more ↗</button></article>
-      <article class="service"><span class="service-num">04 / CONTENT</span><h3>Content & Short-form Support</h3><p>Content assistance, simple video edits using CapCut, visual asset preparation, and repurposing existing content for digital channels.</p><small>Creative · Practical · Detail-focused</small><button class="learn-more" type="button" data-service="Content & Short-form Support">Learn more ↗</button></article>
-      <article class="service"><span class="service-num">05 / WEB</span><h3>Basic Website Design</h3><p>Simple, clean website and landing-page support, including layout updates, content placement, and brand-aligned visual presentation.</p><small>Clear · Responsive-minded · Brand-led</small><button class="learn-more" type="button" data-service="Basic Website Design">Learn more ↗</button></article>
+  <section class="section services" id="services"><div class="wrap">
+    <div class="section-head services-head">
+      <div class="eyebrow">Ways I can support you / 01—05</div>
+      <h2>Considered support for the work behind your business.</h2>
+      <p>Choose the kind of support you need. Each service can be shaped around your priorities, existing tools, and day-to-day workflow.</p>
     </div>
+    <div class="service-grid">
+      <article class="service service-card">
+        <div class="service-card-top"><span class="service-num">01</span><span class="service-category">ADMINISTRATION</span></div>
+        <h3>Virtual & Administrative Assistance</h3>
+        <p>Bring more order to the everyday with thoughtful help for admin tasks, research, documents, and digital organization.</p>
+        <div class="service-includes"><span>Organization</span><span>Research</span><span>Daily operations</span></div>
+        <button class="learn-more" type="button" data-service="Virtual & Administrative Assistance">Explore service <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="service service-card">
+        <div class="service-card-top"><span class="service-num">02</span><span class="service-category">SOCIAL MEDIA</span></div>
+        <h3>Social Media Support</h3>
+        <p>Stay consistent online with practical support for content planning, captions, scheduling, and routine page coordination.</p>
+        <div class="service-includes"><span>Content planning</span><span>Publishing</span><span>Page support</span></div>
+        <button class="learn-more" type="button" data-service="Social Media Support">Explore service <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="service service-card">
+        <div class="service-card-top"><span class="service-num">03</span><span class="service-category">VISUAL DESIGN</span></div>
+        <h3>Canva Graphic Design</h3>
+        <p>Give your ideas a clear visual voice with cohesive graphics and digital materials aligned with your brand direction.</p>
+        <div class="service-includes"><span>Social graphics</span><span>Promotions</span><span>Templates</span></div>
+        <button class="learn-more" type="button" data-service="Canva Graphic Design">Explore service <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="service service-card">
+        <div class="service-card-top"><span class="service-num">04</span><span class="service-category">CONTENT CREATION</span></div>
+        <h3>Content & Short-form Support</h3>
+        <p>Turn ideas and existing materials into useful content through preparation, simple video edits, and repurposing support.</p>
+        <div class="service-includes"><span>Content prep</span><span>Simple edits</span><span>Repurposing</span></div>
+        <button class="learn-more" type="button" data-service="Content & Short-form Support">Explore service <span aria-hidden="true">↗</span></button>
+      </article>
+      <article class="service service-card">
+        <div class="service-card-top"><span class="service-num">05</span><span class="service-category">WEB PRESENCE</span></div>
+        <h3>Basic Website Design</h3>
+        <p>Present your business clearly with simple website and landing-page layouts, content placement, and brand-aligned updates.</p>
+        <div class="service-includes"><span>Landing pages</span><span>Layout support</span><span>Content updates</span></div>
+        <button class="learn-more" type="button" data-service="Basic Website Design">Explore service <span aria-hidden="true">↗</span></button>
+      </article>
+    </div>
+    <p class="services-footnote"><span aria-hidden="true">✦</span> Not sure where to start? We can talk through what would be most useful for your workflow.</p>
   </div></section>
-  <section class="section work-section" id="work"><div class="wrap">
+<section class="section work-section" id="work"><div class="wrap">
     <div class="section-head work-section-head">
       <div class="eyebrow">Selected work / 01—03</div>
       <h2>Creative work, shaped with intention.</h2>
@@ -576,7 +666,7 @@
     <form class="contact-form" id="inquiryForm"><h3>Project inquiry</h3><p>Tell me what you need. The form will prepare an email for you to review and send.</p>
       <div class="field-grid"><div class="field"><label for="name">YOUR NAME</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"></div>
       <div class="field"><label for="email">YOUR EMAIL</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div></div><div class="field"><label for="business">BUSINESS NAME <span class="optional">(optional)</span></label><input id="business" name="business" autocomplete="organization" placeholder="Your business or brand"></div>
-      <div class="field"><label for="service">WHAT SUPPORT DO YOU NEED?</label><select id="service" name="service" required><option value="">Choose a service</option><option>Virtual / Administrative Assistance</option><option>Social Media Support</option><option>Canva Graphic Design</option><option>Content & Short-form Support</option><option>Basic Website Design</option><option>Not sure yet / A combination</option></select></div>
+      <div class="field"><label for="service">WHAT SUPPORT DO YOU NEED?</label><select id="service" name="service" required><option value="">Choose a service</option><option>Virtual & Administrative Assistance</option><option>Social Media Support</option><option>Canva Graphic Design</option><option>Content & Short-form Support</option><option>Basic Website Design</option><option>Not sure yet / A combination</option></select></div>
       <div class="field"><label for="budget">BUDGET <span class="optional">(optional)</span></label><input id="budget" name="budget" placeholder="e.g. $100–$250 or open to discussion"></div><div class="field"><label for="timeline">PREFERRED TIMELINE <span class="optional">(optional)</span></label><input id="timeline" name="timeline" placeholder="e.g. Starting next month"></div><div class="field"><label for="message">TELL ME ABOUT YOUR PROJECT</label><textarea id="message" name="message" required placeholder="A few details about your business, goals, tasks, or timeline..."></textarea></div>
       <button class="button" type="submit">Prepare my inquiry ↗</button><p class="form-note" id="formNote">This opens your email app with your inquiry filled in. You can review and send it from your own account.</p><p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
     </form>
@@ -584,6 +674,11 @@
 </main>
 <dialog class="gallery-dialog" id="galleryDialog" aria-label="Portfolio image preview"><div class="dialog-top"><strong id="galleryTitle">Work sample</strong><button class="dialog-close" type="button" data-close="galleryDialog" aria-label="Close image preview">×</button></div><img id="galleryPreview" src="" alt=""><div class="dialog-caption" id="galleryCaption"></div></dialog>
 <dialog class="detail-dialog" id="detailDialog" aria-label="Project details"><div class="dialog-top"><strong>JGA / Project details</strong><button class="dialog-close" type="button" data-close="detailDialog" aria-label="Close project details">×</button></div><div class="detail-body" id="detailBody"></div></dialog>
+<dialog class="detail-dialog service-dialog" id="serviceDialog" aria-label="Service details">
+  <div class="dialog-top"><strong>JGA / Service details</strong><button class="dialog-close" type="button" data-close="serviceDialog" aria-label="Close service details">×</button></div>
+  <div class="detail-body" id="serviceDialogBody"></div>
+  <div class="service-dialog-footer"><button class="button" type="button" id="serviceDialogCta">Discuss this service ↗</button></div>
+</dialog>
 <footer class="footer"><div class="wrap footer-top"><div class="footer-identity"><img src="jga-monogram.webp" alt="JGA logo"><div><div class="footer-brand">JGA / Judy Garcia</div><p>Thoughtful creative and administrative support.</p></div></div><div class="footer-nav"><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#testimonials">Client feedback</a><a href="#why-work">Why work with me</a><a href="#tools">Tools</a><a href="#contact">Contact</a></div><div class="footer-contact"><a href="mailto:judygarcia261@gmail.com">judygarcia261@gmail.com</a><a href="https://www.linkedin.com/in/judy-arpilleda-b29787311/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><div class="wrap footer-bottom"><small>Virtual Assistance · Social Media Support · Creative Design</small><small>© <span id="year"></span> Judy Garcia. All rights reserved.</small><a href="#home">Back to top ↑</a></div></footer>
 <div class="floating-actions" aria-label="Quick contact and navigation"><a class="float-link" href="mailto:judygarcia261@gmail.com" aria-label="Email Judy" title="Email Judy">✉</a><a class="float-link float-top" id="backToTop" href="#home" aria-label="Back to top" title="Back to top">↑</a></div>
 <script>
@@ -637,21 +732,57 @@
     document.getElementById('detailBody').innerHTML='<span class="eyebrow">'+p.category+'</span><h2>'+btn.dataset.project+'</h2><p>'+p.overview+'</p><div class="detail-meta"><div><b>Project focus</b><span>'+p.objective+'</span></div><div><b>My contribution</b><span>'+p.responsibilities+'</span></div><div><b>Tools used</b><span>'+p.tools+'</span></div><div><b>Deliverables</b><span>'+p.deliverables+'</span></div></div>';
     detailDialog.showModal();
   }));
-  const serviceDescriptions={
-    'Virtual & Administrative Assistance':'Practical day-to-day support such as document formatting, data entry, online research, file organization, and routine administrative coordination.',
-    'Social Media Support':'Content planning assistance, caption drafting, post scheduling, and basic social page coordination aligned with your brand direction.',
-    'Canva Graphic Design':'Clean, brand-aligned graphics, promotional materials, presentations, and template customization using Canva.',
-    'Content & Short-form Support':'Content preparation, simple CapCut edits, visual asset organization, and repurposing existing content for social channels.',
-    'Basic Website Design':'Simple landing-page and website layout support, content updates, and visual refinements for a clear, consistent online presence.'
+  const serviceInfo={
+    'Virtual & Administrative Assistance':{
+      category:'ADMINISTRATION & OPERATIONS',
+      summary:'Practical support for the details that keep a business moving. We can organize recurring tasks, prepare documents, research information, and help keep everyday admin work on track.',
+      tasks:['Document formatting and preparation','Online research and data entry','File and digital folder organization','Inbox and calendar support, based on your workflow'],
+      tools:['Google Workspace','Google Drive','Google Docs']
+    },
+    'Social Media Support':{
+      category:'CONTENT & COMMUNITY',
+      summary:'Steady, thoughtful support for showing up online. I can help prepare content, coordinate publishing, and support routine page communication so your channels stay active and aligned.',
+      tasks:['Content planning assistance','Caption drafting and post preparation','Post scheduling and publishing support','Routine page coordination and client inquiry responses'],
+      tools:['Meta Business Suite','Canva']
+    },
+    'Canva Graphic Design':{
+      category:'VISUAL COMMUNICATION',
+      summary:'Clean, purposeful graphics that work with the visual direction you already have. From social media posts to promotional materials and presentation layouts, the goal is clarity and consistency.',
+      tasks:['Social media graphics and promotional posts','Canva template customization','Presentation and simple digital materials','Brand-aligned layout and visual adjustments'],
+      tools:['Canva']
+    },
+    'Content & Short-form Support':{
+      category:'CONTENT CREATION',
+      summary:'Support for turning ideas and existing materials into useful content. This can include preparing visual assets, simple short-form edits, and adapting content for different social channels.',
+      tasks:['Content preparation and asset organization','Simple short-form video editing','Repurposing existing content','Visual support for social media publishing'],
+      tools:['CapCut','Canva']
+    },
+    'Basic Website Design':{
+      category:'WEB PRESENCE',
+      summary:'A clear, considered online home for your business. Support can include simple website or landing-page layouts, placing supplied content, and making brand-aligned visual updates.',
+      tasks:['Simple landing-page layouts','Website content placement and updates','Basic visual and layout refinements','Responsive-minded presentation checks'],
+      tools:['HTML','CSS','GitHub Pages']
+    }
   };
+  const serviceDialog=document.getElementById('serviceDialog');
+  const serviceDialogBody=document.getElementById('serviceDialogBody');
+  let selectedService='';
   document.querySelectorAll('[data-service]').forEach(btn=>btn.addEventListener('click',()=>{
-    const service=btn.dataset.service;
-    document.getElementById('service').value=service;
-    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
-    document.getElementById('formStatus').textContent=service+' selected. Tell me a little about what you need.';
+    selectedService=btn.dataset.service;
+    const p=serviceInfo[selectedService];if(!p)return;
+    serviceDialogBody.innerHTML='<span class="eyebrow">'+p.category+'</span><h2>'+selectedService+'</h2><p>'+p.summary+'</p><div class="eyebrow" style="margin-top:24px">Ways I can help</div><ul class="service-detail-list">'+p.tasks.map(task=>'<li><span aria-hidden="true">✦</span>'+task+'</li>').join('')+'</ul><div class="service-detail-tools"><strong>Tools</strong>'+p.tools.map(tool=>'<span>'+tool+'</span>').join('')+'</div>';
+    serviceDialog.showModal();
   }));
+  document.getElementById('serviceDialogCta').addEventListener('click',()=>{
+    const select=document.getElementById('service');
+    select.value=selectedService;
+    serviceDialog.close();
+    document.getElementById('contact').scrollIntoView({behavior:'smooth'});
+    document.getElementById('formStatus').textContent=selectedService+' selected. Tell me a little about what you need.';
+    window.setTimeout(()=>document.getElementById('name').focus({preventScroll:true}),450);
+  });
   document.querySelectorAll('[data-close]').forEach(btn=>btn.addEventListener('click',()=>document.getElementById(btn.dataset.close).close()));
-  [galleryDialog,detailDialog].forEach(dialog=>dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();}));
+  [galleryDialog,detailDialog,serviceDialog].forEach(dialog=>dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();}));
 
   document.getElementById('inquiryForm').addEventListener('submit',function(event){
     event.preventDefault();
