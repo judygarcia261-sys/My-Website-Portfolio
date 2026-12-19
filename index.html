@@ -546,6 +546,39 @@
     }
     @media(prefers-reduced-motion:reduce){.about-work-link{transition:none!important}}
 
+  
+    /* JGA testimonial refinement — presentation-led editorial layout */
+    .testimonials{position:relative;overflow:hidden;background:#eee8de;color:#292620}
+    .testimonials:before{content:"";position:absolute;inset:0 auto 0 0;width:1px;background:rgba(184,154,107,.42)}
+    .testimonials .wrap{position:relative;z-index:1}
+    .testimonials-header{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(220px,.55fr);align-items:end;gap:48px;margin-bottom:42px}
+    .testimonials-header h2{max-width:16ch;margin:13px 0 0;font:500 clamp(2.45rem,4.7vw,3.8rem)/1.1 var(--serif);letter-spacing:-.05em;color:#292620}
+    .testimonials-header h2 em{color:#a8895b;font-weight:400}
+    .testimonials-header>p{max-width:34ch;margin:0 0 5px;color:#766f65;font-size:.88rem;line-height:1.85}
+    .testimonial-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:stretch}
+    .testimonial-card{position:relative;display:flex;flex-direction:column;min-height:290px;padding:28px 31px 26px;overflow:hidden;background:#fffefa;border:1px solid #e0d7ca;border-top:2px solid #b89a6b;box-shadow:0 9px 28px rgba(40,37,32,.035);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+    .testimonial-card:hover{transform:translateY(-3px);border-color:#cbb58e;box-shadow:0 16px 34px rgba(40,37,32,.065)}
+    .testimonial-card-top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-bottom:17px;border-bottom:1px solid #ebe4d9;color:#927b57;font-size:.58rem;font-weight:700;letter-spacing:.16em}
+    .testimonial-mark{height:48px;color:#c4aa80;font:500 5.4rem/.92 var(--serif);letter-spacing:-.1em}
+    .testimonial-quote{position:relative;flex:1;margin:25px 0 29px;padding:0;border:0;color:#39352e;font:500 clamp(1.17rem,1.7vw,1.42rem)/1.68 var(--serif);letter-spacing:-.012em;max-width:48ch}
+    .testimonial-person{display:flex;align-items:center;gap:13px;padding-top:18px;border-top:1px solid #ebe4d9}
+    .testimonial-initial{display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border:1px solid #d8c8ad;border-radius:50%;color:#8f7550;background:#fbf8f1;font:500 .88rem var(--serif)}
+    .testimonial-person strong{display:block;color:#302c25;font:500 1.08rem var(--serif)}
+    .testimonial-person div>span{display:block;margin-top:3px;color:#8b8377;font-size:.63rem;letter-spacing:.12em;text-transform:uppercase}
+    @media(max-width:760px){
+      .testimonials-header{grid-template-columns:1fr;gap:15px;margin-bottom:30px}
+      .testimonials-header h2{font-size:clamp(2.25rem,8vw,3.2rem)}
+      .testimonials-header>p{max-width:52ch}
+      .testimonial-card{min-height:265px}
+    }
+    @media(max-width:560px){
+      .testimonial-grid{grid-template-columns:1fr;gap:13px}
+      .testimonial-card{min-height:0;padding:23px 22px 21px}
+      .testimonial-quote{margin:20px 0 23px;font-size:1.14rem;line-height:1.7}
+      .testimonial-mark{font-size:4.7rem}
+    }
+    @media(prefers-reduced-motion:reduce){.testimonial-card{transition:none!important}.testimonial-card:hover{transform:none}}
+
   </style>
 </head>
 <body>
@@ -741,15 +774,37 @@
     <div class="certs"><article class="cert"><img src="Social Media Cert- HubSpot.png" alt="HubSpot Academy social media certification"><h3>Social Media Certification</h3><p>HubSpot Academy</p></article><article class="cert"><img src="Semrush Academy Certificate.jpg" alt="Semrush Academy social media marketing certificate"><h3>Social Media Marketing Crash Course</h3><p>Semrush Academy</p></article></div>
   </div></section>
 
-  <section class="section testimonials" id="testimonials"><div class="wrap">
-    <div class="section-head"><div class="eyebrow">Kind words</div><h2>Thoughtful work, appreciated.</h2><p>A little feedback goes a long way. Here are the client comments shared for this portfolio.</p></div>
-    <div class="testimonial-grid">
-      <article class="testimonial-card"><p class="testimonial-quote">“Your passion for social media management is clear. Thanks for going the extra mile — we notice and appreciate it, Judy!”</p><div class="testimonial-person"><div class="testimonial-initial" aria-hidden="true">JH</div><div><strong>James Houston</strong><span>Client feedback</span></div></div></article>
-      <article class="testimonial-card"><p class="testimonial-quote">“Judy, your quick thinking in handling social media challenges is impressive. Your problem-solving skills are great.”</p><div class="testimonial-person"><div class="testimonial-initial" aria-hidden="true">AB</div><div><strong>Athena Brown</strong><span>Client feedback</span></div></div></article>
+  <section class="section testimonials" id="testimonials">
+  <div class="wrap">
+    <div class="testimonials-header">
+      <div>
+        <div class="eyebrow">A few kind words / 01—02</div>
+        <h2>Good work is remembered.<br><em>Good partnerships, too.</em></h2>
+      </div>
+      <p>Thoughtful feedback from people who have experienced my creative and social media support.</p>
     </div>
-  </div></section>
+    <div class="testimonial-grid">
+      <article class="testimonial-card">
+        <div class="testimonial-card-top"><span>01 / CLIENT FEEDBACK</span><span class="testimonial-mark" aria-hidden="true">“</span></div>
+        <blockquote class="testimonial-quote">Your passion for social media management is clear. Thanks for going the extra mile — we notice and appreciate it, Judy!</blockquote>
+        <div class="testimonial-person">
+          <span class="testimonial-initial" aria-hidden="true">JH</span>
+          <div><strong>James Houston</strong><span>Client feedback</span></div>
+        </div>
+      </article>
+      <article class="testimonial-card">
+        <div class="testimonial-card-top"><span>02 / CLIENT FEEDBACK</span><span class="testimonial-mark" aria-hidden="true">“</span></div>
+        <blockquote class="testimonial-quote">Judy, your quick thinking in handling social media challenges is impressive. Your problem-solving skills are great.</blockquote>
+        <div class="testimonial-person">
+          <span class="testimonial-initial" aria-hidden="true">AB</span>
+          <div><strong>Athena Brown</strong><span>Client feedback</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
-  <section class="section contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><div class="eyebrow">Start a conversation</div><h2>Let’s make your workload lighter.</h2><p>Have a project in mind or need an extra pair of hands? Share a little about your business and the support you’re looking for. I’ll be happy to hear from you.</p><div class="contact-detail"><span>Email</span><a href="mailto:judygarcia261@gmail.com">judygarcia261@gmail.com</a></div><div class="contact-detail"><span>Location</span><p>Surigao City, Philippines · Working remotely</p></div><div class="contact-detail"><span>Professional links</span><div class="social-links"><a href="https://www.linkedin.com/in/judy-arpilleda-b29787311/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div>
+<section class="section contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><div class="eyebrow">Start a conversation</div><h2>Let’s make your workload lighter.</h2><p>Have a project in mind or need an extra pair of hands? Share a little about your business and the support you’re looking for. I’ll be happy to hear from you.</p><div class="contact-detail"><span>Email</span><a href="mailto:judygarcia261@gmail.com">judygarcia261@gmail.com</a></div><div class="contact-detail"><span>Location</span><p>Surigao City, Philippines · Working remotely</p></div><div class="contact-detail"><span>Professional links</span><div class="social-links"><a href="https://www.linkedin.com/in/judy-arpilleda-b29787311/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div></div>
     <form class="contact-form" id="inquiryForm"><h3>Project inquiry</h3><p>Tell me what you need. The form will prepare an email for you to review and send.</p>
       <div class="field-grid"><div class="field"><label for="name">YOUR NAME</label><input id="name" name="name" autocomplete="name" required placeholder="Your name"></div>
       <div class="field"><label for="email">YOUR EMAIL</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div></div><div class="field"><label for="business">BUSINESS NAME <span class="optional">(optional)</span></label><input id="business" name="business" autocomplete="organization" placeholder="Your business or brand"></div>
